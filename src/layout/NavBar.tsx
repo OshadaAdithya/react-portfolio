@@ -49,7 +49,7 @@ export const NavBar = () => {
                                 {link.label}
                             </a>
                         ))}
-                        <Button>Contact Me</Button>
+                        <Button>Contact Me Please</Button>
                     </div>
                 </div>)}
 
